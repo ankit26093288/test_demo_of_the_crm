@@ -26,13 +26,5 @@ ankit.demo = function (ExecutionContext)
         }
 }
 
-ankit.showthesubgriddata = function(ExecutionContext)
-{
-    var formcontext = ExecutionContext.getformContext();
-    var value = formcontext.getAttribute("blmfirs_name").getValue();
 
-    if(value)
-    {
-        console.log(value);
-    }
-    }
+    
